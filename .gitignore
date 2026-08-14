@@ -1,0 +1,15 @@
+consultbae.db
+uploads/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.n8n/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
