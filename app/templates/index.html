@@ -1,0 +1,15 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ConsultBae Audio Collection</title>
+<style>body{font-family:Arial;max-width:760px;margin:40px auto;padding:20px}input,button{padding:10px;margin:7px 0;width:100%}button{cursor:pointer}.card{border:1px solid #ddd;padding:18px;border-radius:10px}</style>
+</head><body>
+<div class="card">
+<h1>Audio Collection</h1>
+<p>Enter worker details and upload an audio recording.</p>
+<form action="/submit" method="post" enctype="multipart/form-data">
+<label>Name</label><input name="name" required>
+<label>Phone</label><input name="phone" required>
+<label>Audio file</label><input type="file" name="audio" accept="audio/*" required>
+<button type="submit">Submit audio</button>
+</form>
+<p><a href="/submissions">View submissions</a></p>
+</div></body></html>
